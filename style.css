@@ -1,0 +1,127 @@
+body{
+
+    background:#E9FFE8;
+    
+    font-family:Arial;
+    
+    font-size:24px;
+    
+    color:#134b13;
+    
+    margin:0;
+    
+    }
+    
+    header{
+    
+    background:#198754;
+    
+    color:white;
+    
+    text-align:center;
+    
+    padding:30px;
+    
+    }
+    
+    .menu{
+    
+    display:flex;
+    
+    justify-content:center;
+    
+    gap:20px;
+    
+    padding:20px;
+    
+    flex-wrap:wrap;
+    
+    }
+    
+    .menu button{
+    
+    font-size:26px;
+    
+    padding:20px;
+    
+    border:none;
+    
+    border-radius:15px;
+    
+    background:#2EAF53;
+    
+    color:white;
+    
+    cursor:pointer;
+    
+    }
+    
+    .cards{
+    
+    display:grid;
+    
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    
+    gap:30px;
+    
+    padding:40px;
+    
+    }
+    
+    .card{
+    
+    background:white;
+    
+    border-radius:20px;
+    
+    padding:40px;
+    
+    text-align:center;
+    
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    
+    }
+    
+    .card i{
+    
+    font-size:90px;
+    
+    color:#198754;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    .card h2{
+    
+    font-size:40px;
+    
+    }
+    
+    .card button{
+    
+    margin-top:20px;
+    
+    font-size:28px;
+    
+    padding:15px 30px;
+    
+    background:#198754;
+    
+    color:white;
+    
+    border:none;
+    
+    border-radius:15px;
+    
+    cursor:pointer;
+    
+    }
+    
+    .alto{
+    
+    background:black;
+    
+    color:yellow;
+    
+    }
